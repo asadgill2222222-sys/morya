@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://morya-beauty-centre.vercel.app/sitemap.xml
